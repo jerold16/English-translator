@@ -1,0 +1,31 @@
+.grd-pink {
+  background: #FFEAEC;
+  background: linear-gradient(180deg, rgba(255, 234, 236, 1) 30%, rgba(255, 255, 255, 1) 100%);
+}
+
+.bg-pink {
+  background-color: #F83965;
+}
+
+.text-grey {
+  color: #6F7287;
+}
+
+.text-teal {
+  color: #159A8F;
+}
+
+.bg-grd {
+  background: #4A8EFF;
+  background: linear-gradient(93deg, rgba(255, 116, 216, 1) 0%,rgba(74, 142, 255, 1) 100%);
+}
+
+.text-grd {
+  background: linear-gradient(93deg,  #FF74D8 0%,#4A8EFF 100%,);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  /* for Firefox */
+  font-weight: bold;
+  /* optional */
+}
